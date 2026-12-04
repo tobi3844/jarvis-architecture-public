@@ -4,7 +4,7 @@
 
 **Ziel:** Ich beschreibe eine App-Idee kurz am Handy. Jarvis macht eine Vorprüfung auf rechtliche Zulässigkeit, Ethik, Datenschutz und Machbarkeit, plant, baut, lässt unabhängig prüfen und liefert die signierte Android-App aus. Ich entscheide an zwei Stellen: bei der Annahme des Auftrags und bei der Abnahme des Ergebnisses.
 
-**Stand:** Jarvis ist im Aufbau. Die abgeschottete Bauumgebung steht, ihre Isolation ist nachgewiesen. Die Steuerzentrale läuft und ist getestet. Die Werkbank, in der die KI-Agenten arbeiten, wird gerade in Betrieb genommen. Automatische Prüfungen, Auslieferung und Bedienoberfläche folgen in den weiteren Phasen.
+**Stand:** Jarvis ist im Aufbau, Phase 4 von 8. Die Steuerzentrale läuft, ebenso der abgesicherte Agentenlauf: KI-Agenten arbeiten in abgeschotteten Containern auf einer eigenen Werkbank. In Arbeit ist die automatische Prüf- und Auslieferungskette mit Sicherheitsprüfungen, Signierung und eigener App-Auslieferung. Die Bedienoberfläche folgt danach.
 
 ## Worauf die Architektur ausgelegt ist
 
